@@ -23,6 +23,9 @@ const FEEDS = [
 ];
 
 const MAX_ITEMS = 24;
+// Newest items kept PER SOURCE, so one high-volume publisher can't crowd out
+// the less-frequent (but high-value) sources. 7 sources x 3 = a balanced feed.
+const MAX_PER_SOURCE = 3;
 
 module.exports = async function () {
   const collected = [];
@@ -70,14 +73,28 @@ module.exports = async function () {
     })
   );
 
-  // De-duplicate by link, sort newest-first, cap the list.
+  // De-duplicate by link.
   const seen = new Set();
-  const items = collected
-    .filter((i) => {
-      if (seen.has(i.link)) return false;
-      seen.add(i.link);
-      return true;
-    })
+  const deduped = collected.filter((i) => {
+    if (seen.has(i.link)) return false;
+    seen.add(i.link);
+    return true;
+  });
+
+  // Balance the feed: keep only the newest MAX_PER_SOURCE items from each
+  // source before merging, so a prolific publisher can't dominate the list
+  // and every source stays represented. Then present everything newest-first.
+  const bySource = new Map();
+  for (const it of deduped) {
+    if (!bySource.has(it.source)) bySource.set(it.source, []);
+    bySource.get(it.source).push(it);
+  }
+  const balanced = [];
+  for (const arr of bySource.values()) {
+    arr.sort((a, b) => new Date(b.date) - new Date(a.date));
+    balanced.push(...arr.slice(0, MAX_PER_SOURCE));
+  }
+  const items = balanced
     .sort((a, b) => new Date(b.date) - new Date(a.date))
     .slice(0, MAX_ITEMS);
 
