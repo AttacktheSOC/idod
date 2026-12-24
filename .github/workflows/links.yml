@@ -1,0 +1,20 @@
+name: Check links
+
+# GitHub emails you when a scheduled run fails.
+on:
+  schedule:
+    - cron: "0 14 1 * *" # 1st of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm run links

@@ -1,9 +1,28 @@
 # In Defense of Defenders (IDOD)
-Currently a work-in-progress.
-Hosted at: [In Defense of Defenders](https://indefenseofdefenders.org)
 
-The aim of this website will be simple, bring more awareness to the work of Civil Society Organizations (CSOs) and Human Rights Defenders (HMDs) all over the world. The other aim will be to do what little I can with my particular niche set of skills and knowledge and look to help CSOs/NPOs/NGOs and individuals alike protect themselves from threats both digital & physical.
+The site at [indefenseofdefenders.org](https://indefenseofdefenders.org).
 
-This is something I've wanted to do for a long time at some level but never knew where to start, how much impact I could actually make (if any), and in what form to act. So here is an attempt at starting something, anything. Just getting it out there and seeing where it leads. I feel this is just the first iteration or step of this journey and I'm happy and excited to have started it.
+The aim is simple: point human rights defenders, civil society organizations and nonprofits toward help that already exists, and do what little I can with my particular niche set of skills to help them protect themselves.
 
-Stay tuned!
+This is something I've wanted to do for a long time at some level but never knew where to start, how much impact I could actually make (if any), and in what form to act. So here is an attempt at starting something, anything. Just getting it out there and seeing where it leads.
+
+## Working on it
+
+Needs Node 20 or newer.
+
+```
+npm ci
+npm run serve    # local preview
+npm run build    # builds to _site
+npm test         # checks the build: dashes, internal links, headings
+npm run links    # opens every outside link and reports dead or moved ones
+```
+
+| To change | Edit |
+| --- | --- |
+| The directory | `src/_data/directory.json` |
+| "What's going on?" on the homepage | `src/_data/situations.json` |
+| Email, Signal username, menu | `src/_data/site.json` |
+| Page text | `src/*.njk` |
+
+When you check an entry, open the page and read it, then update its `checked` date. The link checker runs monthly and can't tell when a fund has closed.

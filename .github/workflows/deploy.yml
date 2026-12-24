@@ -5,11 +5,6 @@ on:
   push:
     branches:
       - main
-  # Refresh the auto-generated Research & News feed twice daily
-  # (rebuilds the site so the RSS feed is re-fetched). Times are UTC.
-  schedule:
-    - cron: "20 11 * * *"   # ~06:00/07:00 America/New_York
-    - cron: "20 23 * * *"   # ~18:00/19:00 America/New_York
   # Allow manual runs from the Actions tab
   workflow_dispatch:
 
@@ -32,7 +27,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: "npm"
 
       - name: Install dependencies
@@ -40,6 +35,9 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Check the built site
+        run: npm test
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
