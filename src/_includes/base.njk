@@ -3,7 +3,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'{% if script %}; script-src 'self'{% endif %}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
     <meta name="color-scheme" content="light dark">
@@ -25,6 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/style.css">
+    {% if script %}<script type="module" src="{{ script }}"></script>{% endif %}
   </head>
   <body>
     <a class="skip" href="#main">Skip to main content</a>
@@ -45,7 +46,7 @@
     </main>
     <footer>
       <div class="wrap">
-        <p>{{ site.title }} is run by {{ site.author }}. No trackers, no ads, no account.</p>
+        <p>{{ site.title }} is run by {{ site.author }}. There are no trackers or ads, and you don't need an account.</p>
         <p>Signal: {{ site.signal }}. Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       </div>
     </footer>

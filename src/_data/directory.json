@@ -7,7 +7,7 @@
       {
         "name": "Access Now Digital Security Helpline",
         "url": "https://www.accessnow.org/help/",
-        "what": "Real people who help activists, journalists, human rights defenders and civil society groups with digital attacks. They say they reply within two hours. They'll check that your case fits what they do before they start.",
+        "what": "Real people who help activists, journalists, human rights defenders and civil society groups with digital attacks. They say they'll reply within two hours, and they'll check that your case fits what they do before they start.",
         "notes": [
           "Free",
           "24/7",
@@ -58,7 +58,7 @@
   {
     "id": "basics",
     "title": "Get the basics right",
-    "intro": "Guides written for people who don't work in tech. Pick one and do the first three things in it.",
+    "intro": "These are written for people who don't work in tech. If you're not sure where to begin, just pick one and do the first three things in it.",
     "entries": [
       {
         "name": "Surveillance Self-Defense",
@@ -92,7 +92,7 @@
       {
         "name": "Data Detox Kit",
         "url": "https://datadetoxkit.org/",
-        "what": "Easy everyday steps for your phone, your apps and what's out there about you. A good place to start if all of this is new.",
+        "what": "Easy everyday steps for your phone, your apps and what's out there about you, and a good place to start if all of this is new.",
         "notes": [
           "Free"
         ],
@@ -101,7 +101,7 @@
       {
         "name": "Freedom of the Press Foundation",
         "url": "https://freedom.press/digisec/",
-        "what": "Guides for journalists on protecting sources, accounts and devices. They also run trainings.",
+        "what": "Guides for journalists on protecting sources, accounts and devices, and they run trainings too.",
         "notes": [
           "Free guides"
         ],
@@ -112,7 +112,7 @@
   {
     "id": "nonprofits",
     "title": "Help for nonprofits",
-    "intro": "For organizations that don't have a security person, or any IT person at all.",
+    "intro": "For organizations that don't have a security person, or maybe don't have an IT person at all.",
     "entries": [
       {
         "name": "Protect.ngo",
@@ -166,12 +166,12 @@
   {
     "id": "tools",
     "title": "Private tools",
-    "intro": "Get these from the official links below. Fake copies of privacy tools are a common trick.",
+    "intro": "Fake copies of privacy tools are a common trick, so please get these from the official links below.",
     "entries": [
       {
         "name": "Signal",
         "url": "https://signal.org/",
-        "what": "Encrypted messages and calls. If you only change one thing, move your sensitive chats here.",
+        "what": "Encrypted messages and calls. If you're only going to change one thing, I'd move your sensitive chats here.",
         "notes": [
           "Free",
           "open source"
@@ -201,7 +201,7 @@
       {
         "name": "CryptPad",
         "url": "https://cryptpad.org/",
-        "what": "Encrypted documents, spreadsheets and forms you can edit together. An alternative to Google Docs.",
+        "what": "Encrypted documents, spreadsheets and forms you can edit together, kind of like Google Docs.",
         "notes": [
           "Free plan",
           "open source"
@@ -231,7 +231,7 @@
       {
         "name": "GrapheneOS",
         "url": "https://grapheneos.org/",
-        "what": "A hardened version of Android for people at higher risk. Takes some technical comfort to set up.",
+        "what": "A hardened version of Android for people at higher risk. You'll want to be fairly comfortable with tech to set it up.",
         "notes": [
           "Free",
           "Pixel phones"
@@ -241,7 +241,7 @@
       {
         "name": "VeraCrypt",
         "url": "https://veracrypt.io/",
-        "what": "Encrypts drives and USB sticks. The project moved here from veracrypt.fr.",
+        "what": "Encrypts drives and USB sticks. They've moved here from veracrypt.fr, in case you've got the old link.",
         "notes": [
           "Free",
           "open source"
@@ -268,7 +268,7 @@
       {
         "name": "Getting around internet blocks",
         "url": "https://securityinabox.org/en/internet-connection/circumvention",
-        "what": "Security in-a-Box explains how blocking works and which tools to consider. Read this before you pick one.",
+        "what": "Security in-a-Box explains how blocking works and which tools to consider, so it's worth reading before you pick one.",
         "notes": [
           "Free guide"
         ],
@@ -277,7 +277,7 @@
       {
         "name": "Psiphon",
         "url": "https://psiphon.ca/en/index.html",
-        "what": "Easy to use and made for getting past blocks. The free version has ads.",
+        "what": "It's easy to use and made for getting past blocks, though the free version has ads.",
         "notes": [
           "Free with ads",
           "Android, iOS, Windows"
@@ -287,7 +287,7 @@
       {
         "name": "OONI",
         "url": "https://ooni.org/",
-        "what": "Test whether sites are blocked where you are, and see what's blocked around the world. Read their notes on risk before you run a test.",
+        "what": "You can test whether sites are blocked where you are and see what's blocked around the world. Please read their notes on risk before you run a test.",
         "notes": [
           "Free",
           "open source"
@@ -299,7 +299,7 @@
   {
     "id": "safety",
     "title": "Safety and wellbeing",
-    "intro": "Staying safe is more than phones and passwords.",
+    "intro": "There's a lot more to staying safe than phones and passwords, and that includes looking after yourself.",
     "entries": [
       {
         "name": "Protection International",
@@ -351,7 +351,7 @@
   {
     "id": "legal",
     "title": "Legal help",
-    "intro": "Organizations that defend people, and digital rights, in court.",
+    "intro": "These organizations defend people and their digital rights in court.",
     "entries": [
       {
         "name": "Media Defence",
@@ -374,7 +374,7 @@
       {
         "name": "Digital Freedom Fund",
         "url": "https://digitalfreedomfund.org/",
-        "what": "Funds court cases that protect digital rights. Applications open in rounds.",
+        "what": "Funds court cases that protect digital rights, with applications opening in rounds.",
         "notes": [
           "Europe-focused"
         ],
@@ -385,7 +385,7 @@
   {
     "id": "funding",
     "title": "Funding",
-    "intro": "Money to get through a crisis or fix your security. These open and close, so check before you plan around one.",
+    "intro": "Money to help you get through a crisis or fix your security. These open and close, so check before you plan around one.",
     "entries": [
       {
         "name": "Front Line Defenders Protection Grants",
@@ -399,7 +399,7 @@
       {
         "name": "Digital Defenders Partnership",
         "url": "https://www.digitaldefenders.org/funds/",
-        "what": "Grants for defenders facing digital threats. The emergency fund was closed when last checked.",
+        "what": "Grants for defenders facing digital threats, though the emergency fund was closed when it was last checked.",
         "notes": [
           "Closed at last check"
         ],
@@ -408,7 +408,7 @@
       {
         "name": "Open Technology Fund",
         "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
-        "what": "Funds technology that fights censorship and surveillance. Takes applications year round.",
+        "what": "Funds technology that fights censorship and surveillance, and they take applications year round.",
         "notes": [
           "Grants"
         ],

@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: What would you do?
+permalink: /dilemmas/
+description: "Short stories about the hard calls people make while they're helping others. Decide what you'd do, and find out who's there to help."
+script: /assets/js/dilemmas.js
+---
+<div class="wrap split intro">
+  <div>
+    <h1>What would you do?</h1>
+    <p>If you spend your days helping and defending other people, hard calls can come out of nowhere. It might be a letter from the bank, a strange message, or a phone that's been out of your hands for three hours.</p>
+    <p>Each of these takes about two minutes. You decide what you'd do, and then I'll tell you a bit about the people who can help when it happens for real.</p>
+    <p><a class="button" href="/dilemmas/{{ dilemmas[0].slug }}/" data-random data-dilemmas="{% for x in dilemmas %}{{ x.slug }}{% if not loop.last %} {% endif %}{% endfor %}">Give me one</a></p>
+    <p class="fine" data-progress role="status"></p>
+  </div>
+  <section aria-labelledby="all">
+    <h2 id="all">Or pick your own</h2>
+    <ul class="picks">
+      {% for d in dilemmas %}<li><a href="/dilemmas/{{ d.slug }}/" data-pick="{{ d.slug }}">{{ d.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+<section class="band" aria-labelledby="made">
+  <div class="wrap split">
+    <h2 id="made">A bit about these</h2>
+    <div>
+      <p>The people are made up, but the problems are real ones. None of the stories are about one particular person, group or country.</p>
+      <p>I'm not keeping score, because every option is something a sensible person might do and they all cost you something.</p>
+      <p>Your browser remembers which ones you've opened so you don't get repeats, but it doesn't save what you picked and none of it gets sent to me. <span data-forget hidden><button type="button">Forget what I've opened</button></span></p>
+      <p>If you do this kind of work and something here doesn't ring true, <a href="/contact/">let me know</a> and I'll fix it.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap split" aria-labelledby="real">
+  <h2 id="real">Is this happening to you?</h2>
+  <div><p>Then don't worry about the game, and <a href="/resources/#emergency">start with urgent help</a> instead.</p></div>
+</section>

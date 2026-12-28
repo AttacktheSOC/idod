@@ -1,0 +1,518 @@
+[
+  {
+    "slug": "the-night-before-launch",
+    "title": "The night before launch",
+    "setup": "It's the night before Amara's organization publishes a report on illegal land seizures, and a volunteer messages her to say the group's website is now sending visitors to a gambling site. Journalists already have the link, the launch is at 9 a.m., and the only person who knows the admin password is traveling with a weak signal. Amara's got a few hours to figure out what to do.",
+    "choices": [
+      {
+        "text": "Take the site offline and launch the report on social media.",
+        "note": "Readers stay away from a harmful site and the report still gets out, but it's launching without the home her group's work usually lives in."
+      },
+      {
+        "text": "Stay up and try to fix it yourselves before morning.",
+        "note": "Nobody knows the site better than her own team and there isn't much time, though it's easy to fix the part you can see and miss how the attacker got in."
+      },
+      {
+        "text": "Contact a free digital security helpline tonight.",
+        "note": "She'd have people on it who deal with this every day, but she'd also be trusting strangers with her group's systems on very short notice."
+      }
+    ],
+    "reveal": "There isn't a clean answer here, because she's trading between protecting her readers and protecting her moment. A launch is often when a site gets the most attention, so this kind of timing is painful and pretty common. What a lot of groups don't know until after a crisis is that there are free digital security helplines for exactly this, open around the clock and in a bunch of languages. The handlers who answer usually get back to you within hours and help contain the damage so the work can go on, and there are services that'll protect a civil society website from attacks for free, too.",
+    "door": {
+      "text": "If you'd like to know who's on the other end of that message,",
+      "label": "they're at the top of my list",
+      "url": "/resources/#emergency"
+    },
+    "sources": [
+      {
+        "claim": "Access Now Digital Security Helpline: free, 24/7, multilingual, responds within two hours, serves civil society",
+        "url": "https://www.accessnow.org/help/"
+      },
+      {
+        "claim": "Deflect (eQualitie): free website protection for qualifying civil society groups since 2011",
+        "url": "https://deflect.ca/non-profits/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "a-letter-from-the-bank",
+    "title": "A letter from the bank",
+    "setup": "Joseph is 67 and keeps the books for a small association that runs a free legal advice line for people with disabilities. Today a letter came from their bank saying the account will be closed in 30 days, and it doesn't say why. There's a grant payment from a foreign foundation due next month that staff salaries depend on, so Joseph has to decide what he's doing first.",
+    "choices": [
+      {
+        "text": "Open an account at another bank as fast as possible.",
+        "note": "That keeps the money moving, which is what his staff need most, but there's nothing stopping the next bank from doing the same thing."
+      },
+      {
+        "text": "Ask the bank for its reasons and push back formally.",
+        "note": "It might get the decision reversed and it leaves a paper trail, though it could easily take longer than the month he's got."
+      },
+      {
+        "text": "Ask a network of other nonprofits for advice and backing.",
+        "note": "Someone else has probably been through this and knows what works. He'd just have to share a stressful problem before he fully understands it himself."
+      }
+    ],
+    "reveal": "There's a name for this, and it's de-risking. Banks sometimes close or refuse accounts for nonprofits they see as risky under anti-money-laundering rules, whether or not the group's done anything wrong, and groups that get money from abroad are often hit hardest. It's a quiet way for good work to get squeezed, and most people have never heard of it. The good news is that there are financial access advocates who work on this with nonprofits, banks and regulators, and they help groups push back. Joseph's far from the first treasurer to get this letter.",
+    "door": {
+      "text": "If your group's been through this, or you're just curious who's working on it, have a look at",
+      "label": "the Global NPO Coalition",
+      "url": "https://fatfplatform.org/"
+    },
+    "sources": [
+      {
+        "claim": "Charity & Security Network, de-risking forms (account closures, delayed payments, refused accounts)",
+        "url": "https://charityandsecurity.org/issue/Financial%20Action%20Task%20Force%20(FATF)"
+      },
+      {
+        "claim": "Just Security, 'Rethinking Risk': de-risking regardless of wrongdoing",
+        "url": "https://www.justsecurity.org/92828/rethinking-risk-reducing-harm-to-nonprofits-in-the-push-to-counter-terrorism-financing/"
+      },
+      {
+        "claim": "Charity & Security Network event summary: tri-sector dialogues between government, civil society, and banks",
+        "url": "https://charityandsecurity.org/news/event-summary-the-future-of-fatf-recommendation-8-for-financial-integrity-and-for-civil-society/"
+      },
+      {
+        "claim": "Global NPO Coalition on FATF, de-risking roundtables",
+        "url": "https://fatfplatform.org/stories/roundtables-to-address-de-risking-lessons-learned/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "an-interview-request",
+    "title": "An interview request",
+    "setup": "Samir is a student organizer campaigning for the release of classmates who've been detained. He gets a message from someone who says they're a reporter at a well-known international news outlet, and they'd like to interview him. They've sent a link where he can sign in to see their questions, and they want an answer today. The coverage could really help his friends, so he has to decide how to reply.",
+    "choices": [
+      {
+        "text": "Reply and ask to talk on a video call first.",
+        "note": "It's reasonable to want to see who you're talking to, but a convincing impostor could still get past a video call."
+      },
+      {
+        "text": "Check the reporter through the outlet's own public contact details.",
+        "note": "Looking up the contact yourself is a really good habit. It can be slow, though, and the chance at coverage might pass while he waits."
+      },
+      {
+        "text": "Forward the message to a digital security helpline to check.",
+        "note": "They can look at the link safely so he doesn't have to, as long as he's OK pausing on something that feels urgent."
+      }
+    ],
+    "reveal": "Pretending to be a journalist is a well-documented way of getting to activists, because an interview is exactly what they're hoping for. Checking the person through a separate channel is a good instinct however you do it. What fewer people know is that you can send a suspicious message to a helpline or to the threat researchers who study these campaigns, and one report from one activist has kicked off an investigation that uncovered attacks on many others. So being careful here can protect more people than just Samir, and he doesn't have to judge a strange link by himself.",
+    "door": {
+      "text": "If you've got a strange message of your own,",
+      "label": "here's who can take a look at it",
+      "url": "/resources/#emergency"
+    },
+    "sources": [
+      {
+        "claim": "Citizen Lab, 'Tall Tales': impersonation of journalists targeting diaspora activists and reporters",
+        "url": "https://citizenlab.ca/research/how-chinese-actors-use-impersonation-and-stolen-narratives-to-perpetuate-digital-transnational-repression/"
+      },
+      {
+        "claim": "The Record: investigation began after one activist reported suspicious outreach to Citizen Lab",
+        "url": "https://therecord.media/china-linked-hackers-led-phishing-campaigns-journalists"
+      },
+      {
+        "claim": "Citizen Lab, 'Rivers of Phish' (with Access Now): advises targets to contact Access Now's helpline",
+        "url": "https://citizenlab.ca/research/sophisticated-phishing-targets-russias-perceived-enemies-around-the-globe/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "the-site-that-stopped-loading",
+    "title": "The site that stopped loading",
+    "setup": "Tomás runs a small, independent news site in his home region. The day after he publishes a story about a local construction contract, readers start writing in to say the site won't load on the main local networks, even though people outside the region can still see it. He wants his readers back, and he'd like some proof of what's going on.",
+    "choices": [
+      {
+        "text": "Move the reporting to social media platforms that still work.",
+        "note": "He'd reach readers quickly, but those platforms can be blocked too and he doesn't control them."
+      },
+      {
+        "text": "Share guides for tools that help readers get around blocks.",
+        "note": "His own site stays alive for the people who read it, though each of them has to work out whether it's safe to use those tools where they live."
+      },
+      {
+        "text": "Ask readers to help record the block as public evidence.",
+        "note": "It's a lot harder to deny a block when there's evidence of it, but testing from inside a blocked network can be risky for the people doing it."
+      }
+    ],
+    "reveal": "Blocking often comes right after a sensitive story, and people respond in all three of these ways. You might not expect who helps, though. There are volunteers all over the world running free measurement software that records blocks with timestamps, so journalists and researchers have public evidence to work with. There are also ordinary people, often far away, who run small tools on their own computers and phones to help readers on censored networks get connected. In the first half of 2026 about 146,000 of those volunteer connections checked in each day, and most of the people behind them will never meet Tomás.",
+    "door": {
+      "text": "If you'd like to be one of those volunteers, OONI is a good place to start and",
+      "label": "it's on my list",
+      "url": "/resources/#blocked"
+    },
+    "sources": [
+      {
+        "claim": "OONI: volunteers run OONI Probe to measure blocking; data published openly",
+        "url": "https://ooni.org/support/ooni-censorship-measurement-campaigns/"
+      },
+      {
+        "claim": "OONI: informed consent and testing risk in high-risk contexts",
+        "url": "https://ooni.org/post/2026-measuring-internet-censorship-trends-challenges-impact/"
+      },
+      {
+        "claim": "Tor Project blog: ~146,000 unique Snowflake volunteer proxy IPs per day in first half of 2026",
+        "url": "https://blog.torproject.org/snowflake-volunteer-standalone-app-to-help-people-bypass-censorship/"
+      },
+      {
+        "claim": "Tor Support: anyone on an uncensored network can run a Snowflake proxy",
+        "url": "https://support.torproject.org/anti-censorship/running-snowflake/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "the-river-report",
+    "title": "The river report",
+    "setup": "Rosa is a retired chemistry teacher whose volunteer group tested the river near a factory and put the results online. Now the factory's owner is suing them for defamation and asking for more money than the group has ever had. A lawyer friend says the case could drag on for years whether they win or lose, and the group's meeting tonight to decide what to do.",
+    "choices": [
+      {
+        "text": "Take down the report and try to settle quietly.",
+        "note": "Her members are spared years of stress and cost, but the findings come down and some people may trust the group a little less."
+      },
+      {
+        "text": "Keep the report up and fight the case in court.",
+        "note": "They'd be standing up for the work and the principle behind it, though it could take years and they can't afford it without help."
+      },
+      {
+        "text": "Keep the report up and make the lawsuit itself public.",
+        "note": "Going public can bring in allies and support, and it also puts more eyes on the group when things are already tense."
+      }
+    ],
+    "reveal": "Lawsuits like this are often called SLAPPs, which are cases meant less to win than to wear critics down with cost and time. If the group settles to protect its members, that's a respectable choice. If they'd rather fight, they probably don't have to do it alone, because there are legal defense organizations that fund these cases and free-speech lawyers who'll take them for free or at a reduced rate. Some coalitions even keep lists of those lawyers. It also helps when groups speak out together, since that can make this kind of lawsuit less attractive to bring in the first place.",
+    "door": {
+      "text": "If you're looking for that kind of help,",
+      "label": "start with the legal section of my list",
+      "url": "/resources/#legal"
+    },
+    "sources": [
+      {
+        "claim": "Media Defence: funds legal defense and connects journalists and watchdogs with lawyers in SLAPP cases",
+        "url": "https://www.mediadefence.org/strategic-lawsuits-against-public-participation/"
+      },
+      {
+        "claim": "CASE (Coalition Against SLAPPs in Europe) Get Help: map of pro bono / reduced-fee legal services",
+        "url": "https://www.the-case.eu/get-help/"
+      },
+      {
+        "claim": "CIMA, 'Fighting SLAPPs': coalitions and solidarity as a deterrent; purpose is to exhaust critics",
+        "url": "https://www.cima.ned.org/publication/fighting-slapps-what-can-media-lawyers-and-funders-do/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "an-address-posted",
+    "title": "An address, posted",
+    "setup": "Ife writes a popular blog about women's rights at work. This morning a stranger posted her home address in a long comment thread, and now other accounts are sharing it with angry messages. She's safe right now and her sister's offered her spare room, so she's working out what to do today about her home, her blog and the posts.",
+    "choices": [
+      {
+        "text": "Go offline and stay with her sister for a while.",
+        "note": "Stepping back to stay safe isn't giving up. The blog will go quiet for a bit while she regroups, and that's OK."
+      },
+      {
+        "text": "Keep writing, and quietly save a record of every message.",
+        "note": "A careful record will help if she goes to the platforms, a lawyer or a support group later, but staying visible through this takes a real toll."
+      },
+      {
+        "text": "Report the posts and contact a support organization for help.",
+        "note": "They'll know how to push the platforms and plan what's next. It can take a while for help to arrive, though, and she's still got today to get through."
+      }
+    ],
+    "reveal": "This is usually called doxing. It's a common way to go after people who speak out, and women get targeted more often. A lot of people end up doing some of all three, so they'll step away for a few days, keep a quiet record and get help. There are free guides, like the Digital First Aid Kit, that walk you through doxing and harassment step by step, and there are harassment response specialists and helplines who can help her lock down her accounts and think through what's next. Whatever she does, it's up to her how fast she goes.",
+    "door": {
+      "text": "If this is happening to you or someone you know,",
+      "label": "here's who can help",
+      "url": "/resources/#emergency"
+    },
+    "sources": [
+      {
+        "claim": "Digital First Aid Kit 3.0: covers doxing, harassment, impersonation; refers to support providers",
+        "url": "https://www.digitaldefenders.org/digital-first-aid-kit-3-0-new-workflows-languages-and-website/"
+      },
+      {
+        "claim": "Access Now helpline: helps secure social media and responds to harassment of civil society",
+        "url": "https://www.accessnow.org/help/"
+      },
+      {
+        "claim": "APC Digital Security First Aid Kit: women defenders face heightened online attacks",
+        "url": "https://www.apc.org/en/irhr/digital-security-first-aid-kit-intro"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "an-invitation-to-rest",
+    "title": "An invitation to rest",
+    "setup": "Grace has run a small legal clinic for domestic workers for six years. She hasn't taken a real break in three, and lately she can't sleep. A program that gives defenders a few weeks of rest has invited her to come, but the dates overlap with a court hearing she's spent months preparing for, and she's got until Friday to answer.",
+    "choices": [
+      {
+        "text": "Accept, and hand the hearing to a trusted colleague.",
+        "note": "Resting now might be what keeps Grace going for years, but it's hard to let go of a case she knows this well."
+      },
+      {
+        "text": "Decline for now and ask to come later in the year.",
+        "note": "The hearing stays in her hands and the rest waits a little longer, even though she's already not sleeping."
+      },
+      {
+        "text": "Take a shorter break close to home instead.",
+        "note": "It's a middle path and a lot easier to arrange, though it might not give her the distance she needs."
+      }
+    ],
+    "reveal": "Burnout is widely reported among human rights defenders, and so is secondary trauma, which is what can happen when you carry other people's hardest moments for a living. Rest has become part of how these groups look after each other because of it. Some organizations have coordinators who run rest and respite programs, where defenders can get a short break somewhere safe, and others build time off into their plans and budgets so it's never all on one person. Whichever way Grace goes, she's protecting something that matters, and plenty of defenders now treat rest as part of the job.",
+    "door": {
+      "text": "If you're running on empty yourself,",
+      "label": "there are people on my list who can help with that",
+      "url": "/resources/#safety"
+    },
+    "sources": [
+      {
+        "claim": "Front Line Defenders Rest & Respite Programme: short stays, invitation-based",
+        "url": "https://www.frontlinedefenders.org/en/programme/rest-respite"
+      },
+      {
+        "claim": "New Tactics: HRDs experience high levels of fatigue, burnout, and secondary trauma",
+        "url": "https://www.newtactics.org/conversations/balancing-human-rights-activism-and-self-care/"
+      },
+      {
+        "claim": "ProtectDefenders.eu on mental health in HRD work",
+        "url": "https://protectdefenders.eu/supporting-mental-health-in-human-rights-defenders-work/"
+      },
+      {
+        "claim": "Global Fund for Women: collective care; dedicated time and funding for care",
+        "url": "https://www.globalfundforwomen.org/latest/article/women-human-rights-defenders-community-care/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "a-new-label",
+    "title": "A new label",
+    "setup": "Arman is 24 and helps run a youth group that teaches workshops on how local government works. Most of their funding comes from an international foundation, and a new law says groups with foreign funding have to register under a special label and print it on everything they publish. If they miss the deadline they're facing heavy fines, so the team's got two weeks to decide.",
+    "choices": [
+      {
+        "text": "Register, add the label, and keep teaching.",
+        "note": "The workshops carry on, which is what the students need, but the label might scare some of them away."
+      },
+      {
+        "text": "Refuse to register and join a legal challenge.",
+        "note": "They'd be standing up for every group in the same spot, and risking fines and a long fight that they might not win."
+      },
+      {
+        "text": "Give up foreign funding and shrink to what's raised locally.",
+        "note": "The law wouldn't apply to them anymore, but they'd probably lose most of their budget and reach far fewer students."
+      }
+    ],
+    "reveal": "Laws that restrict civic groups are spreading, and in 2025 one global monitor counted new or proposed ones in at least 66 countries. Real organizations have taken each of these paths, and they don't usually decide alone. There are lawyers and researchers who track these laws country by country, and some funds have given small grants that help groups push back, or comply without having to close. In one case, a small grant to a single group helped almost 1,700 organizations get through a new re-registration process.",
+    "door": {
+      "text": "If you're wondering what the rules look like in different countries,",
+      "label": "ICNL keeps track of them",
+      "url": "https://www.icnl.org/our-work/cross-border-funding"
+    },
+    "sources": [
+      {
+        "claim": "CIVICUS Monitor, People Power Under Attack 2025: restrictive laws adopted or proposed in at least 66 countries",
+        "url": "https://monitor.civicus.org/globalfindings_2025/"
+      },
+      {
+        "claim": "ICNL cross-border funding work and Civic Freedom Monitor",
+        "url": "https://www.icnl.org/our-work/cross-border-funding"
+      },
+      {
+        "claim": "Global Citizen on Lifeline Fund: resiliency grant helped almost 1,700 organizations with re-registration",
+        "url": "https://www.globalcitizen.org/en/content/lifeline-fund-civic-space/"
+      },
+      {
+        "claim": "Lifeline rapid response advocacy grants",
+        "url": "https://www.csolifeline.org/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "three-hours-without-a-phone",
+    "title": "Three hours without a phone",
+    "setup": "Karim is a lawyer who represents workers in labor disputes. On his way home from a conference, airport officials take his phone for three hours and then hand it back without explaining why. There aren't any charges or paperwork, and the phone seems normal, but it's got messages with clients on it and he has a full day of calls tomorrow. He has to decide what to do with it.",
+    "choices": [
+      {
+        "text": "Keep using it, but move sensitive conversations elsewhere.",
+        "note": "He can keep working tomorrow, but he's still trusting a phone that was out of his hands for three hours."
+      },
+      {
+        "text": "Retire the phone and set up a new one.",
+        "note": "It's a clean start, though it'll cost him money and time, and he may still need to check his old accounts."
+      },
+      {
+        "text": "Ask experts to examine it before deciding.",
+        "note": "They might be able to tell him what happened and help him protect his clients, but it can take a while and there may not be a certain answer."
+      }
+    ],
+    "reveal": "The usual advice is that once a phone's been out of your hands, you should assume it could be compromised even if it looks fine. Every option here comes back to Karim wanting to protect his clients, and that's the right thing to be thinking about. There are forensic analysts at digital rights organizations who'll examine a phone with the owner's consent, and they'll tell you that the free scans you can run yourself can leave you feeling safer than you are. If the phone does have to be replaced, some emergency funds for defenders can help pay for it.",
+    "door": {
+      "text": "If you've got a phone you're not sure about,",
+      "label": "here's who to ask",
+      "url": "/resources/#emergency"
+    },
+    "sources": [
+      {
+        "claim": "MVT project: public indicators insufficient, false sense of security; consensual forensic support via Access Now's helpline (primary)",
+        "url": "https://github.com/mvt-project/mvt"
+      },
+      {
+        "claim": "Amnesty Security Lab: seized devices should be checked by experts (guidance only; public forensic requests paused since 2 Apr 2025)",
+        "url": "https://securitylab.amnesty.org/get-help/"
+      },
+      {
+        "claim": "Digital Defenders Partnership Incident Emergency Fund: covers replacement of taken hardware",
+        "url": "https://hreusa.org/2024/01/23/digital-defenders-partnership-incident-emergency-fund/"
+      },
+      {
+        "claim": "Lifeline emergency grants: equipment replacement (confirm still open)",
+        "url": "https://freedomhouse.org/programs/emergency-assistance-and-thematic-programs/lifeline-embattled-cso-assistance-fund"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "the-broken-lock",
+    "title": "The broken lock",
+    "setup": "Lucía coordinates a fishing cooperative that's been speaking out against illegal trawling. Overnight someone broke into their small office, and while they didn't take much, files were moved and the lock's broken. Everyone's shaken but safe, and they want to keep meeting. The cooperative doesn't have much money, so Lucía has to work out how to secure the place this week.",
+    "choices": [
+      {
+        "text": "Fix the lock with the group's own money and move on.",
+        "note": "It's quick and it keeps things normal, but a new lock might not be all they need anymore."
+      },
+      {
+        "text": "Apply for an emergency protection grant, with paperwork and references.",
+        "note": "A grant can pay for real improvements, if she's got the time to apply and people who can vouch for the group."
+      },
+      {
+        "text": "Move meetings to members' homes for now.",
+        "note": "They can keep meeting away from the office, although it does bring the risk home to members' families."
+      }
+    ],
+    "reveal": "There are people whose job is weeks like this one. Protection grant officers help defenders pay for things like stronger locks, safer offices and digital security. The grants are usually small and often don't cover everything, and you'll usually need to show a history of your work, often with someone who can vouch for you, so it helps to know those people before anything goes wrong. A few organizations offer this kind of support, and some of them will work with informal or unregistered groups too.",
+    "door": {
+      "text": "If your group could use something like this,",
+      "label": "there are a few grants on my list",
+      "url": "/resources/#funding"
+    },
+    "sources": [
+      {
+        "claim": "Front Line Defenders Protection Grants: physical, digital, legal, medical; up to €7,500; generally not 100%",
+        "url": "https://www.frontlinedefenders.org/en/programme/protection-grants"
+      },
+      {
+        "claim": "Lifeline Embattled CSO Assistance Fund: consortium of seven INGOs; emergency grants for security; references required; CSOs need not be registered",
+        "url": "https://www.csolifeline.org/"
+      },
+      {
+        "claim": "FLD Emergency Protection Grants open to informal groups and unregistered collectives",
+        "url": "https://help.globalstudentforum.org/articles/emergency-protection-grants-front-line-defenders/"
+      },
+      {
+        "claim": "TripleFunds summary of Lifeline eligibility (need not be registered; document a history of activism)",
+        "url": "https://triple-funds.com/tf-entry/emergency-grants-from-lifeline/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "faces-in-the-frame",
+    "title": "Faces in the frame",
+    "setup": "Leila filmed a peaceful protest about water shortages in her town, including the moment officers detained two protesters. It's a clear video, and you can see a lot of her neighbors' faces in it. Some friends are asking her to post it now while people are paying attention, and others want to hold on to it so it can help hold someone accountable later. She's got the phone in her hand and has to decide.",
+    "choices": [
+      {
+        "text": "Post it now while people are paying attention.",
+        "note": "Timing matters and it could bring in support fast, but her neighbors' faces go public along with it."
+      },
+      {
+        "text": "Blur the faces first, then post later today.",
+        "note": "She gets to tell the story and still look out for the people in it, even if it costs her a few hours."
+      },
+      {
+        "text": "Send it privately to a human rights documentation group.",
+        "note": "They know how to preserve it as evidence, though people may have moved on by the time they've handled it properly."
+      }
+    ],
+    "reveal": "She's weighing speed against the people in the video, and it's a hard one. Posting fast can bring real support, and plenty of people choose to. Guides written for people in Leila's position suggest hiding bystanders' faces, checking for clothing or anything else that could give someone away, and sharing the edited copy while you keep the original somewhere safe, because the unedited one can count as evidence later. There are human rights documentation specialists who train people to film safely and help verify and preserve what they've got, so what's on Leila's phone could matter for a long time.",
+    "door": {
+      "text": "If you ever find yourself filming something like this,",
+      "label": "WITNESS has a guide that's worth reading first",
+      "url": "https://vae.witness.org/video-as-evidence-field-guide/"
+    },
+    "sources": [
+      {
+        "claim": "WITNESS Video as Evidence: minimizing harm, blur faces, check clothing/metadata",
+        "url": "https://vae.witness.org/portfolio_page/minimizing-harm-while-exposing-abuse/"
+      },
+      {
+        "claim": "WITNESS Concealing Identity tip sheet: store unedited original securely, post blurred copy",
+        "url": "https://s3-us-west-2.amazonaws.com/librarywebfiles/Training+Materials/Training+PDFs/WITNESS+Tip+Sheets/English/ConcealingIdentity_v1_0.pdf"
+      },
+      {
+        "claim": "WITNESS Video as Evidence Field Guide",
+        "url": "https://vae.witness.org/video-as-evidence-field-guide/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  },
+  {
+    "slug": "passing-it-on",
+    "title": "Passing it on",
+    "setup": "Two years ago Priya's tenants' rights group was hacked, and a helpline walked them through the recovery. She's learned enough since then to help other groups in her city, and now one in a nearby town has asked her to run a workshop. She's busy, and teaching would make her more visible. She'd like to say yes, but she has to work out how.",
+    "choices": [
+      {
+        "text": "Say yes and run the workshop herself.",
+        "note": "It'll mean more coming from someone who's been through it, but it's more work and more attention in a life that's already full."
+      },
+      {
+        "text": "Connect them with a trained digital security facilitator.",
+        "note": "They'd get someone experienced and Priya would get her time back, though they'd miss out on learning from a group like their own."
+      },
+      {
+        "text": "Send them free guides now and plan a workshop later.",
+        "note": "They can get started right away, even if guides tend to work better when there's someone to go through them with you."
+      }
+    ],
+    "reveal": "A lot of the digital security help in this world gets passed from one person to the next, and any of these keeps that going. There are networks that support local digital security trainers so they don't burn out doing it alone, and there are free guides like Security in-a-Box, the Electronic Frontier Foundation's Surveillance Self-Defense and the Digital First Aid Kit that give anyone a place to start. Plenty of the people who help now started out like Priya, needing a hand themselves.",
+    "door": {
+      "text": "If you'd like to learn enough to help someone else,",
+      "label": "these are the guides I'd start with",
+      "url": "/resources/#basics"
+    },
+    "sources": [
+      {
+        "claim": "Digital Defenders Partnership: supports rapid responders and digital security facilitators",
+        "url": "https://www.digitaldefenders.org/"
+      },
+      {
+        "claim": "Front Line Defenders Digital Protection: field-based consultants; Security in-a-Box",
+        "url": "https://www.frontlinedefenders.org/en/programme/digital-protection"
+      },
+      {
+        "claim": "EFF Surveillance Self-Defense",
+        "url": "https://ssd.eff.org/"
+      },
+      {
+        "claim": "Digital First Aid Kit",
+        "url": "https://digitalfirstaid.org/"
+      }
+    ],
+    "defenderReviewed": false,
+    "lastVerified": "2026-09-22"
+  }
+]
