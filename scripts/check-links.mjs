@@ -1,11 +1,11 @@
-// Opens every outside link in the directory. Fails on dead links and on links
+// Opens every outside link in the directory, the homepage list and the dilemmas. Fails on dead links and on links
 // that now land on a different domain, since either can mean a group has
 // closed or moved. It can't tell if a fund has closed: read the page for that,
 // then update "checked" in src/_data/directory.json.
 import { readFileSync } from "node:fs";
 
 const load = (name) => JSON.parse(readFileSync(new URL(`../src/_data/${name}.json`, import.meta.url), "utf8"));
-const urls = [...new Set([...load("directory").flatMap((g) => g.entries), ...load("situations")].map((e) => e.url))];
+const urls = [...new Set([...load("directory").flatMap((g) => g.entries), ...load("situations"), ...load("dilemmas").map((d) => d.door)].map((e) => e.url))].filter((url) => url.startsWith("https:"));
 const domain = (url) => new URL(url).hostname.replace(/^www\./, "");
 
 async function check(url) {

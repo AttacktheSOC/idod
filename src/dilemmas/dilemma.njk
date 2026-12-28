@@ -1,0 +1,40 @@
+---
+layout: base.njk
+pagination:
+  data: dilemmas
+  size: 1
+  alias: d
+  addAllPagesToCollections: true
+permalink: "/dilemmas/{{ d.slug }}/"
+script: /assets/js/dilemmas.js
+eleventyComputed:
+  title: "{{ d.title }}"
+  description: "A two-minute story about a hard call someone has to make while they're helping other people. What would you do?"
+---
+{%- set next = dilemmas[(pagination.pageNumber + 1) % dilemmas.length] -%}
+<article class="wrap split intro dilemma" data-slug="{{ d.slug }}">
+  <div>
+    <h1>{{ d.title }}</h1>
+    <p class="fine"><a href="/dilemmas/">All the dilemmas</a></p>
+  </div>
+  <div>
+    <p>{{ d.setup }}</p>
+    <h2>What would you do?</h2>
+    <p>There isn't a right answer, so just open the one you'd lean toward and see how it might play out.</p>
+    <div class="choices">
+      {% for c in d.choices %}<details name="choice">
+        <summary>{{ c.text }}</summary>
+        <p>{{ c.note }}</p>
+      </details>
+      {% endfor %}
+    </div>
+    <div class="reveal">
+      <h2>It's a tough one</h2>
+      <p>{{ d.reveal }}</p>
+      <p>{{ d.door.text }} <a href="{{ d.door.url }}">{{ d.door.label }}</a>.</p>
+      <p><a class="button" href="/dilemmas/{{ next.slug }}/" data-random data-dilemmas="{% for x in dilemmas %}{{ x.slug }}{% if not loop.last %} {% endif %}{% endfor %}">Give me another</a></p>
+      <p class="fine" data-share="{{ site.url }}/dilemmas/" hidden><button type="button">Copy a link to share</button> <span role="status"></span></p>
+    </div>
+    <p class="fine">The people in these stories are made up, but if you're facing something like this yourself, <a href="/resources/#emergency">start with urgent help</a>.</p>
+  </div>
+</article>

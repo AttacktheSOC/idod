@@ -22,7 +22,14 @@ npm run links    # opens every outside link and reports dead or moved ones
 | --- | --- |
 | The directory | `src/_data/directory.json` |
 | "What's going on?" on the homepage | `src/_data/situations.json` |
+| The dilemmas | `src/_data/dilemmas.json` |
 | Email, Signal username, menu | `src/_data/site.json` |
 | Page text | `src/*.njk` |
 
 When you check an entry, open the page and read it, then update its `checked` date. The link checker runs monthly and can't tell when a fund has closed.
+
+## The dilemmas
+
+Each one is a made-up person with a real kind of problem, two or three sensible options, and a pointer to who helps. Visitors get a random one they haven't opened yet. There's no schedule: add an entry to `dilemmas.json` and it's in the mix.
+
+`sources`, `defenderReviewed` and `lastVerified` are for editors and never show on the site. Only set `defenderReviewed` to true after someone who has done this work has read it.
