@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: Find help
+permalink: /resources/
+description: "Free tools and organizations for human rights defenders, activists, journalists and nonprofits: urgent help, private tools, legal help, funding and more."
+---
+<div class="wrap split intro">
+  <h1>Find help</h1>
+  <div>
+    <p>These are organizations and tools I'd point a friend to. I don't run any of them and nobody pays to be here.</p>
+    <p><strong>Think your phone or computer is being watched?</strong> Use a different one to look for help, somewhere you trust. Whoever is watching may see what you do on it.</p>
+  </div>
+</div>
+<div class="wrap split">
+  <nav class="jump" aria-label="On this page">
+    <ul>
+      {% for g in directory %}<li><a href="#{{ g.id }}">{{ g.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <div>
+    {% for g in directory %}
+    <section class="group" id="{{ g.id }}" aria-labelledby="{{ g.id }}-title">
+      <h2 id="{{ g.id }}-title">{{ g.title }}</h2>
+      <p>{{ g.intro }}</p>
+      <ul class="entries">
+        {% for e in g.entries %}<li>
+          <h3><a href="{{ e.url }}">{{ e.name }}</a></h3>
+          <p>{{ e.what }}</p>
+          <p class="fine">{{ e.notes | join(", ") }}. Checked <time datetime="{{ e.checked }}">{{ e.checked | longDate }}</time></p>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+    <p>Know something that belongs here, or found a link that's gone bad? <a href="/contact/">Tell me</a>.</p>
+  </div>
+</div>

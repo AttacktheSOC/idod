@@ -1,0 +1,498 @@
+[
+  {
+    "id": "emergency",
+    "title": "Urgent help",
+    "intro": "Start here if an account has been taken over, a device was seized, your site is under attack, or you're being threatened.",
+    "entries": [
+      {
+        "name": "Access Now Digital Security Helpline",
+        "url": "https://www.accessnow.org/help/",
+        "what": "Real people who help activists, journalists, human rights defenders and civil society groups with digital attacks. They say they reply within two hours. They'll check that your case fits what they do before they start.",
+        "notes": [
+          "Free",
+          "24/7",
+          "10 languages"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Digital First Aid Kit",
+        "url": "https://digitalfirstaid.org/",
+        "what": "Asks what's wrong, walks you through fixing it, and points you to a responder if you can't. You can download a copy to use offline.",
+        "notes": [
+          "Free",
+          "14 languages"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Front Line Defenders",
+        "url": "https://www.frontlinedefenders.org/en/secure-contact-human-rights-defenders",
+        "what": "For human rights defenders at risk, including physical danger. This link goes to their encrypted contact form.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Amnesty International Security Lab",
+        "url": "https://securitylab.amnesty.org/get-help/",
+        "what": "Helps activists, journalists and civil society groups who may have been targeted with spyware, including checking phones and laptops for signs of it.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Feminist Helplines",
+        "url": "https://feministhelplines.org/",
+        "what": "Find a helpline for online harassment, stalking and other tech-enabled gender-based violence.",
+        "notes": [
+          "Free",
+          "English and Spanish"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "basics",
+    "title": "Get the basics right",
+    "intro": "Guides written for people who don't work in tech. Pick one and do the first three things in it.",
+    "entries": [
+      {
+        "name": "Surveillance Self-Defense",
+        "url": "https://ssd.eff.org/",
+        "what": "Short guides from the Electronic Frontier Foundation, including sets for activists, journalists and people going to protests.",
+        "notes": [
+          "Free",
+          "many languages"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Security in-a-Box",
+        "url": "https://securityinabox.org/en/",
+        "what": "Step-by-step guides for activists and human rights defenders, covering phones, computers, accounts and messaging.",
+        "notes": [
+          "Free",
+          "13 languages"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Totem",
+        "url": "https://totem-project.org/",
+        "what": "Short online courses on digital security and privacy for activists and journalists.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Data Detox Kit",
+        "url": "https://datadetoxkit.org/",
+        "what": "Easy everyday steps for your phone, your apps and what's out there about you. A good place to start if all of this is new.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Freedom of the Press Foundation",
+        "url": "https://freedom.press/digisec/",
+        "what": "Guides for journalists on protecting sources, accounts and devices. They also run trainings.",
+        "notes": [
+          "Free guides"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "nonprofits",
+    "title": "Help for nonprofits",
+    "intro": "For organizations that don't have a security person, or any IT person at all.",
+    "entries": [
+      {
+        "name": "Protect.ngo",
+        "url": "https://protect.ngo/act-now/nonprofit",
+        "what": "Matches nonprofits with vetted security volunteers for jobs of one to four hours, plus urgent help if something happens. Formerly the CyberPeace Institute.",
+        "notes": [
+          "Free if eligible",
+          "any country"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "GCA Toolkit for Mission-Based Organizations",
+        "url": "https://gcatoolkit.org/mission-based-orgs/",
+        "what": "Seven sets of free tools and instructions, from listing what you have to backing it up.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Cloudflare Project Galileo",
+        "url": "https://www.cloudflare.com/galileo/",
+        "what": "Protects public-interest websites from being knocked offline or broken into.",
+        "notes": [
+          "Free if eligible"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Deflect",
+        "url": "https://deflect.ca/",
+        "what": "Website protection run by eQualitie, with a no-cost option for nonprofits that qualify.",
+        "notes": [
+          "Free if eligible"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "TechSoup",
+        "url": "https://www.techsoup.org/",
+        "what": "Donated and discounted software and hardware, including Microsoft and security products.",
+        "notes": [
+          "Discounts",
+          "eligibility varies"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "title": "Private tools",
+    "intro": "Get these from the official links below. Fake copies of privacy tools are a common trick.",
+    "entries": [
+      {
+        "name": "Signal",
+        "url": "https://signal.org/",
+        "what": "Encrypted messages and calls. If you only change one thing, move your sensitive chats here.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "KeePassXC",
+        "url": "https://keepassxc.org/",
+        "what": "A password manager that keeps everything on your own computer.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Tor Browser",
+        "url": "https://www.torproject.org/",
+        "what": "Hides which sites you visit and gets around many blocks. In some places, using Tor draws attention, so check your local situation first.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "CryptPad",
+        "url": "https://cryptpad.org/",
+        "what": "Encrypted documents, spreadsheets and forms you can edit together. An alternative to Google Docs.",
+        "notes": [
+          "Free plan",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OnionShare",
+        "url": "https://onionshare.org/",
+        "what": "Send files straight to someone over Tor, without a company in the middle.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Tails",
+        "url": "https://tails.net/",
+        "what": "A whole operating system on a USB stick that uses Tor and is built to leave no trace on the computer.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "GrapheneOS",
+        "url": "https://grapheneos.org/",
+        "what": "A hardened version of Android for people at higher risk. Takes some technical comfort to set up.",
+        "notes": [
+          "Free",
+          "Pixel phones"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "VeraCrypt",
+        "url": "https://veracrypt.io/",
+        "what": "Encrypts drives and USB sticks. The project moved here from veracrypt.fr.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Briar",
+        "url": "https://briarproject.org/",
+        "what": "Messaging that can work over Bluetooth or Wi-Fi when the internet is down. It's in maintenance mode, so don't expect new features.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "blocked",
+    "title": "Get around blocking",
+    "intro": "For when sites or apps are blocked, or the internet is being shut down. Getting around blocks is illegal in some places, so weigh that first.",
+    "entries": [
+      {
+        "name": "Getting around internet blocks",
+        "url": "https://securityinabox.org/en/internet-connection/circumvention",
+        "what": "Security in-a-Box explains how blocking works and which tools to consider. Read this before you pick one.",
+        "notes": [
+          "Free guide"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Psiphon",
+        "url": "https://psiphon.ca/en/index.html",
+        "what": "Easy to use and made for getting past blocks. The free version has ads.",
+        "notes": [
+          "Free with ads",
+          "Android, iOS, Windows"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OONI",
+        "url": "https://ooni.org/",
+        "what": "Test whether sites are blocked where you are, and see what's blocked around the world. Read their notes on risk before you run a test.",
+        "notes": [
+          "Free",
+          "open source"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "safety",
+    "title": "Safety and wellbeing",
+    "intro": "Staying safe is more than phones and passwords.",
+    "entries": [
+      {
+        "name": "Protection International",
+        "url": "https://www.protectioninternational.org/",
+        "what": "Works with defenders on security plans, with free manuals and online learning.",
+        "notes": [
+          "Free manuals"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Holistic Security Manual",
+        "url": "https://holistic-security.tacticaltech.org/",
+        "what": "A free book on planning for physical, digital and emotional safety together.",
+        "notes": [
+          "Free"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Rory Peck Trust",
+        "url": "https://rorypecktrust.org/",
+        "what": "Crisis, safety and therapy support for freelance journalists.",
+        "notes": [
+          "Freelance journalists"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "The Self-Investigation",
+        "url": "https://theselfinvestigation.com/",
+        "what": "Stress and burnout training for people who work in media.",
+        "notes": [
+          "Media workers"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Global Center for Journalism and Trauma",
+        "url": "https://www.gcjt.org/",
+        "what": "Guidance on covering trauma and looking after yourself while you do. The Dart Center now sends people here.",
+        "notes": [
+          "Journalists"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "legal",
+    "title": "Legal help",
+    "intro": "Organizations that defend people, and digital rights, in court.",
+    "entries": [
+      {
+        "name": "Media Defence",
+        "url": "https://www.mediadefence.org/",
+        "what": "Pays for and arranges legal defense for journalists and independent media, including emergencies.",
+        "notes": [
+          "Journalists"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Electronic Frontier Foundation",
+        "url": "https://www.eff.org/pages/legal-assistance",
+        "what": "How to ask EFF for legal help on digital rights.",
+        "notes": [
+          "US-focused"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Digital Freedom Fund",
+        "url": "https://digitalfreedomfund.org/",
+        "what": "Funds court cases that protect digital rights. Applications open in rounds.",
+        "notes": [
+          "Europe-focused"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "funding",
+    "title": "Funding",
+    "intro": "Money to get through a crisis or fix your security. These open and close, so check before you plan around one.",
+    "entries": [
+      {
+        "name": "Front Line Defenders Protection Grants",
+        "url": "https://www.frontlinedefenders.org/en/programme/protection-grants",
+        "what": "Up to €7,500 for a defender's security, legal fees, medical costs from an attack, or family support while a defender is in prison.",
+        "notes": [
+          "Grants"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Digital Defenders Partnership",
+        "url": "https://www.digitaldefenders.org/funds/",
+        "what": "Grants for defenders facing digital threats. The emergency fund was closed when last checked.",
+        "notes": [
+          "Closed at last check"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Open Technology Fund",
+        "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+        "what": "Funds technology that fights censorship and surveillance. Takes applications year round.",
+        "notes": [
+          "Grants"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "NLnet Foundation",
+        "url": "https://nlnet.nl/",
+        "what": "Grants for open source projects that make the internet more private and secure.",
+        "notes": [
+          "Grants"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "research",
+    "title": "Surveillance research",
+    "intro": "The people who investigate spyware and surveillance, and publish what they find.",
+    "entries": [
+      {
+        "name": "Citizen Lab",
+        "url": "https://citizenlab.ca/",
+        "what": "Research on spyware and digital attacks against civil society.",
+        "notes": [
+          "Research"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Forbidden Stories",
+        "url": "https://forbiddenstories.org/",
+        "what": "Journalists who carry on the work of reporters who were threatened, jailed or killed.",
+        "notes": [
+          "Journalism"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Privacy International",
+        "url": "https://privacyinternational.org/",
+        "what": "Investigates and challenges surveillance by governments and companies.",
+        "notes": [
+          "Research"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "404 Media",
+        "url": "https://www.404media.co/tag/surveillance/",
+        "what": "Reporting on surveillance technology and who's buying it.",
+        "notes": [
+          "Journalism"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Atlas of Surveillance",
+        "url": "https://atlasofsurveillance.org/",
+        "what": "Search which surveillance tools US police departments use.",
+        "notes": [
+          "US only"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Team CommUNITY",
+        "url": "https://www.digitalrights.community/",
+        "what": "A global digital rights network with a weekly newsletter of news, jobs and funding.",
+        "notes": [
+          "Community"
+        ],
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "Association for Progressive Communications",
+        "url": "https://www.apc.org/",
+        "what": "A global network working on internet access and rights.",
+        "notes": [
+          "Community"
+        ],
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

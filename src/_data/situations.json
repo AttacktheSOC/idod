@@ -1,0 +1,50 @@
+[
+  {
+    "problem": "Someone got into my account",
+    "url": "https://digitalfirstaid.org/",
+    "name": "Digital First Aid Kit",
+    "note": "Walks you through it, step by step"
+  },
+  {
+    "problem": "I think there's spyware on my phone",
+    "url": "https://www.accessnow.org/help/",
+    "name": "Access Now helpline",
+    "note": "Free, 24/7. Use a different device to contact them"
+  },
+  {
+    "problem": "Our website keeps getting knocked offline",
+    "url": "https://www.cloudflare.com/galileo/",
+    "name": "Project Galileo",
+    "note": "Free protection for public-interest sites"
+  },
+  {
+    "problem": "I might be in physical danger",
+    "url": "https://www.frontlinedefenders.org/en/secure-contact-human-rights-defenders",
+    "name": "Front Line Defenders",
+    "note": "For human rights defenders at risk"
+  },
+  {
+    "problem": "I'm being harassed online",
+    "url": "https://feministhelplines.org/",
+    "name": "Feminist Helplines",
+    "note": "Find a helpline for online and gender-based abuse"
+  },
+  {
+    "problem": "Sites and apps are blocked here",
+    "url": "https://securityinabox.org/en/internet-connection/circumvention",
+    "name": "Security in-a-Box",
+    "note": "How blocking works and what to use"
+  },
+  {
+    "problem": "Our nonprofit needs a security checkup",
+    "url": "https://protect.ngo/act-now/nonprofit",
+    "name": "Protect.ngo",
+    "note": "Free volunteers for eligible nonprofits"
+  },
+  {
+    "problem": "I just want to get the basics right",
+    "url": "https://ssd.eff.org/",
+    "name": "Surveillance Self-Defense",
+    "note": "Short guides in many languages"
+  }
+]

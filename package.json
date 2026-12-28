@@ -1,22 +1,17 @@
 {
   "name": "IDOD",
   "version": "1.0.0",
-  "description": "In Defense of Defenders - practical cybersecurity for human rights defenders",
+  "description": "In Defense of Defenders: free digital security help for people who help and defend other people",
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "scripts": {
-    "build": "npx @11ty/eleventy",
-    "serve": "npx @11ty/eleventy --serve"
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "test": "node scripts/check-site.mjs",
+    "links": "node scripts/check-links.mjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0"
-  },
-  "dependencies": {
-    "@11ty/eleventy-fetch": "^5.1.3",
-    "@11ty/eleventy-plugin-inclusive-language": "^1.0.3",
-    "@11ty/eleventy-plugin-rss": "^3.0.0",
-    "chart.js": "^4.5.1",
-    "rss-parser": "^3.13.0"
+    "@11ty/eleventy": "^3.2.0"
   }
 }
